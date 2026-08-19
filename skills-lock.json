@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "executive-communication": {
+      "source": "refoundai/lenny-skills",
+      "sourceType": "github",
+      "skillPath": "skills/executive-communication/SKILL.md",
+      "computedHash": "ee2073eb5bb506bea12ff3f60a4232b4852a0fe8b83aa8ff06347c8b2834395e"
+    },
+    "public-speaking": {
+      "source": "refoundai/lenny-skills",
+      "sourceType": "github",
+      "skillPath": "skills/public-speaking/SKILL.md",
+      "computedHash": "35570283bca7d1e3ccd85f3bc4070cab24d47a349fac99117f2f732a423025d3"
+    }
+  }
+}
